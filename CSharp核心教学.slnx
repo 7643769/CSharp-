@@ -3,6 +3,7 @@
   <Project Path="封装_成员变量和访问修饰符/封装_成员变量和访问修饰符.csproj" Id="08473272-f31b-4342-88a4-deb5de330a26" />
   <Project Path="封装_成员方法/封装_成员方法.csproj" Id="c56af341-c94c-45ed-885a-d82404f8611c" />
   <Project Path="封装_构造函数_析构函数/封装_构造函数_析构函数.csproj" Id="0863f76a-8a70-4c9a-a0a0-ec4910cb4257" />
+  <Project Path="封装_索引器/封装_索引器.csproj" Id="150d0562-f1b8-4584-b3b0-8caa5aca0e56" />
   <Project Path="成员属性/成员属性.csproj" Id="0db300b8-a086-4963-9130-18fda900f16c" />
   <Project Path="成员属性练习题/成员属性练习题.csproj" Id="c575bd3d-3828-46cc-9ba7-7aee0c6f6585" />
 </Solution>
