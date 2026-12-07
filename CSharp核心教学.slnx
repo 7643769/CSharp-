@@ -7,4 +7,5 @@
   <Project Path="成员属性/成员属性.csproj" Id="0db300b8-a086-4963-9130-18fda900f16c" />
   <Project Path="成员属性练习题/成员属性练习题.csproj" Id="c575bd3d-3828-46cc-9ba7-7aee0c6f6585" />
   <Project Path="索引器练习题/索引器练习题.csproj" Id="1c47ce00-4eab-41d3-beb4-c6de87740474" />
+  <Project Path="静态成员/静态成员.csproj" Id="24924a5b-1d05-4967-9039-eafd993b4390" />
 </Solution>
