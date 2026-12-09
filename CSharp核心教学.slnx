@@ -9,4 +9,6 @@
   <Project Path="索引器练习题/索引器练习题.csproj" Id="1c47ce00-4eab-41d3-beb4-c6de87740474" />
   <Project Path="静态成员/静态成员.csproj" Id="24924a5b-1d05-4967-9039-eafd993b4390" />
   <Project Path="静态成员练习题/静态成员练习题.csproj" Id="0e31f400-1b13-46a5-be82-5a80881ad645" />
+  <Project Path="静态类和静态构造函数/静态类和静态构造函数.csproj" Id="500a0fff-9b99-493b-a472-3ba506d6ec64" />
+  <Project Path="静态类练习题/静态类练习题.csproj" Id="693629fb-ea23-48b6-bd75-8e29ced371c6" />
 </Solution>
